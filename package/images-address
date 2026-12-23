@@ -1,0 +1,3 @@
+# Where the Android image is, for the installer: the address above system/ and vendor/, which
+# giuliac-ut's tools/waydroid/make-ota.sh makes. Another one: sudo sh install.sh --images ADDRESS
+https://raw.githubusercontent.com/alpha-liu-01/giuliac-ut/main/waydroid/ota
