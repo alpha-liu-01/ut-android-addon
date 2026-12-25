@@ -5,7 +5,7 @@ projects, or come from them, and keep those projects' licences.
 
 | Files | From | Licence |
 | --- | --- | --- |
-| `waydroid/patches/0001`, `0003` to `0006` | ours, on Waydroid (Erfan Abdi and others) as UBports packages it | GPL-3.0-or-later ([licenses/GPL-3](licenses/GPL-3)) |
+| `waydroid/patches/0001`, `0003` to `0007` | ours, on Waydroid (Erfan Abdi and others) as UBports packages it | GPL-3.0-or-later ([licenses/GPL-3](licenses/GPL-3)) |
 | `waydroid/patches/0002` | TheKit's, from UBports' `waydroid` merge request !39 | GPL-3.0-or-later |
 
 `autoconfig/waydroid-autoconfig` comes from droidian-android-addon, `shared-folder/` and `location/` from giuliac-ut. Both are by
