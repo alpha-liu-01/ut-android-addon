@@ -68,8 +68,8 @@ touch ~/.local/share/waydroid/shared-folder     # on
 rm ~/.local/share/waydroid/shared-folder        # off
 ```
 
-A changed Waydroid Helper will have switches for this, for app windows and notifications, and for the strength of vibrations. It is
-not released yet.
+[Waydroid Helper](https://github.com/alpha-liu-01/WaydroidHelper/releases) has switches for this, for app windows and notifications, and for the strength of
+vibrations. It is an app of its own.
 
 ## Vibration strength
 
