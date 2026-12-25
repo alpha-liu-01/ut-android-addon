@@ -56,7 +56,13 @@ sudo sh install.sh --images https://raw.githubusercontent.com/alpha-liu-01/giuli
 If the download fails, `sudo /userdata/ut-android-addon/bin/addon images` tries again. The image is a release of its own, in
 [giuliac-ut](https://github.com/alpha-liu-01/giuliac-ut/releases).
 
-To update the addon later, run `sudo sh install.sh` of the new one. The Android image stays.
+To update the addon later, stop Android first, because the installer refuses while it runs. Then install the new one from
+its own folder. The Android image stays.
+
+```sh
+waydroid session stop
+sudo sh install.sh
+```
 
 ## Shared folder
 
